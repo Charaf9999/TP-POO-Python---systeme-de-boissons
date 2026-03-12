@@ -1,0 +1,62 @@
+
+==================================================
+EXEMPLE 1 : BOISSON SIMPLE
+==================================================
+Description : Café simple
+Prix : 2.0€
+
+==================================================
+EXEMPLE 2 : AJOUT D'INGRÉDIENTS
+==================================================
+Commande : Café simple, Lait, Sucre
+Prix : 2.7€
+
+==================================================
+EXEMPLE 3 : AJOUT DE CARAMEL
+==================================================
+Commande : Thé, Caramel
+Prix : 2.3€
+
+==================================================
+EXEMPLE 4 : COMBINAISON DE BOISSONS
+==================================================
+Menu : Café simple + Thé
+Prix total : 3.5€
+
+==================================================
+EXEMPLE 5 : COMMANDE SIMPLE
+==================================================
+Client : Ahmed
+Boissons :
+- Café simple, Lait : 2.5€
+- Thé : 1.5€
+Prix total : 4.0€
+
+==================================================
+EXEMPLE 6 : COMMANDE SUR PLACE
+==================================================
+Commande sur place
+Client : Ahmed
+Boissons :
+- Café simple, Lait, Sucre : 2.7€
+Prix total : 2.7€
+
+==================================================
+EXEMPLE 7 : COMMANDE À EMPORTER
+==================================================
+Commande à emporter
+Client : Ahmed
+Boissons :
+- Thé, Caramel : 2.3€
+Prix total : 2.3€
+
+==================================================
+EXEMPLE 8 : COMMANDE FIDÈLE
+==================================================
+Client : Ahmed
+Boissons :
+- Café simple, Lait, Sucre : 2.7€
+- Thé, Caramel : 2.3€
+Prix total : 5.0€
+Points gagnés : 5
+Points fidélité du client après validation : 5
